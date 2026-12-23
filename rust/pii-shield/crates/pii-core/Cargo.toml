@@ -1,0 +1,13 @@
+[package]
+name = "pii-core"
+description = "Detect, redact and restore PII (cards, Aadhaar, PAN, IBAN, email, phone, UPI, IP)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+regex = { version = "1", default-features = false, features = ["std", "perf"] }
+zeroize = "1"
+
+[dev-dependencies]
+proptest = "1"

@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>pii-shield benchmark</title>
+  <style>
+    body { font: 15px/1.5 system-ui, sans-serif; margin: 2rem auto; max-width: 820px; padding: 0 16px; background: #fff; color: #111; }
+    table { border-collapse: collapse; width: 100%; } td, th { padding: 4px 8px; border-bottom: 1px solid #ddd; text-align: right; }
+    td:first-child, th:first-child { text-align: left; } pre { white-space: pre-wrap; color: #555; }
+  </style>
+</head>
+<body>
+  <h1>Rust/WASM vs JavaScript: PII redaction</h1>
+  <p>Synthetic corpus (fake PII only). Median throughput in MiB/s; higher is better.</p>
+  <div id="out">Running… this takes a minute or two.</div>
+  <pre id="log"></pre>
+  <script type="module" src="./dist/main.js"></script>
+</body>
+</html>

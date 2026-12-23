@@ -1,0 +1,170 @@
+{
+  "accuracy": {
+    "AADHAAR": {
+      "covered": 480,
+      "fn": 0,
+      "fp": 0,
+      "tp": 480
+    },
+    "ALL": {
+      "covered": 34607,
+      "fn": 0,
+      "fp": 1,
+      "tp": 34607
+    },
+    "CARD": {
+      "covered": 7557,
+      "fn": 0,
+      "fp": 0,
+      "tp": 7557
+    },
+    "EMAIL": {
+      "covered": 9870,
+      "fn": 0,
+      "fp": 0,
+      "tp": 9870
+    },
+    "IBAN": {
+      "covered": 444,
+      "fn": 0,
+      "fp": 0,
+      "tp": 444
+    },
+    "IP": {
+      "covered": 480,
+      "fn": 0,
+      "fp": 0,
+      "tp": 480
+    },
+    "PAN": {
+      "covered": 462,
+      "fn": 0,
+      "fp": 0,
+      "tp": 462
+    },
+    "PHONE": {
+      "covered": 7678,
+      "fn": 0,
+      "fp": 1,
+      "tp": 7678
+    },
+    "UPI": {
+      "covered": 7636,
+      "fn": 0,
+      "fp": 0,
+      "tp": 7636
+    }
+  },
+  "accuracy-hard": {
+    "AADHAAR": {
+      "covered": 125,
+      "fn": 119,
+      "fp": 5,
+      "tp": 125
+    },
+    "ALL": {
+      "covered": 11655,
+      "fn": 6482,
+      "fp": 1185,
+      "tp": 10470
+    },
+    "CARD": {
+      "covered": 2433,
+      "fn": 1239,
+      "fp": 3,
+      "tp": 2433
+    },
+    "EMAIL": {
+      "covered": 3087,
+      "fn": 1831,
+      "fp": 0,
+      "tp": 3087
+    },
+    "IBAN": {
+      "covered": 112,
+      "fn": 114,
+      "fp": 0,
+      "tp": 104
+    },
+    "IP": {
+      "covered": 248,
+      "fn": 0,
+      "fp": 0,
+      "tp": 248
+    },
+    "PAN": {
+      "covered": 129,
+      "fn": 130,
+      "fp": 0,
+      "tp": 129
+    },
+    "PHONE": {
+      "covered": 3121,
+      "fn": 1236,
+      "fp": 1177,
+      "tp": 2509
+    },
+    "UPI": {
+      "covered": 2400,
+      "fn": 1813,
+      "fp": 0,
+      "tp": 1835
+    }
+  },
+  "accuracy-sparse": {
+    "AADHAAR": {
+      "covered": 57,
+      "fn": 0,
+      "fp": 0,
+      "tp": 57
+    },
+    "ALL": {
+      "covered": 4627,
+      "fn": 0,
+      "fp": 1,
+      "tp": 4627
+    },
+    "CARD": {
+      "covered": 753,
+      "fn": 0,
+      "fp": 0,
+      "tp": 753
+    },
+    "EMAIL": {
+      "covered": 2188,
+      "fn": 0,
+      "fp": 0,
+      "tp": 2188
+    },
+    "IBAN": {
+      "covered": 48,
+      "fn": 0,
+      "fp": 0,
+      "tp": 48
+    },
+    "IP": {
+      "covered": 56,
+      "fn": 0,
+      "fp": 0,
+      "tp": 56
+    },
+    "PAN": {
+      "covered": 41,
+      "fn": 0,
+      "fp": 0,
+      "tp": 41
+    },
+    "PHONE": {
+      "covered": 768,
+      "fn": 0,
+      "fp": 1,
+      "tp": 768
+    },
+    "UPI": {
+      "covered": 716,
+      "fn": 0,
+      "fp": 0,
+      "tp": 716
+    }
+  }
+}

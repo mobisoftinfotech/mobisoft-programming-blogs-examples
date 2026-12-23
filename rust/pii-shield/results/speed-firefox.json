@@ -1,0 +1,153 @@
+{
+  "env": {
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:129.0) Gecko/20100101 Firefox/129.0",
+    "crossOriginIsolated": true
+  },
+  "results": [
+    {
+      "impl": "JavaScript (TS port)",
+      "size": "1kb",
+      "bytes": 1020,
+      "medianMs": 0.061377245508982034,
+      "mibPerSec": 15.848671517721037,
+      "samples": 15,
+      "itersPerSample": 334
+    },
+    {
+      "impl": "Rust/WASM (size build)",
+      "size": "1kb",
+      "bytes": 1020,
+      "medianMs": 0.1045771144278606,
+      "mibPerSec": 9.30172732395859,
+      "samples": 15,
+      "itersPerSample": 201
+    },
+    {
+      "impl": "Rust/WASM text-only",
+      "size": "1kb",
+      "bytes": 1020,
+      "medianMs": 0.09900497512437856,
+      "mibPerSec": 9.825241625608466,
+      "samples": 15,
+      "itersPerSample": 201
+    },
+    {
+      "impl": "Rust/WASM (speed build)",
+      "size": "1kb",
+      "bytes": 1020,
+      "medianMs": 0.05407185628742635,
+      "mibPerSec": 17.989909530081622,
+      "samples": 15,
+      "itersPerSample": 334
+    },
+    {
+      "impl": "JavaScript (TS port)",
+      "size": "100kb",
+      "bytes": 102387,
+      "medianMs": 9.280000000000049,
+      "mibPerSec": 10.521966835548083,
+      "samples": 15,
+      "itersPerSample": 3
+    },
+    {
+      "impl": "Rust/WASM (size build)",
+      "size": "100kb",
+      "bytes": 102387,
+      "medianMs": 17.76000000000022,
+      "mibPerSec": 5.49796465280887,
+      "samples": 15,
+      "itersPerSample": 1
+    },
+    {
+      "impl": "Rust/WASM text-only",
+      "size": "100kb",
+      "bytes": 102387,
+      "medianMs": 15.25,
+      "mibPerSec": 6.402875556320441,
+      "samples": 15,
+      "itersPerSample": 2
+    },
+    {
+      "impl": "Rust/WASM (speed build)",
+      "size": "100kb",
+      "bytes": 102387,
+      "medianMs": 6.826666666666824,
+      "mibPerSec": 14.30329866707292,
+      "samples": 15,
+      "itersPerSample": 3
+    },
+    {
+      "impl": "JavaScript (TS port)",
+      "size": "1mb",
+      "bytes": 1048362,
+      "medianMs": 88.65999999999985,
+      "mibPerSec": 11.27674163880319,
+      "samples": 15,
+      "itersPerSample": 1
+    },
+    {
+      "impl": "Rust/WASM (size build)",
+      "size": "1mb",
+      "bytes": 1048362,
+      "medianMs": 122.81999999999971,
+      "mibPerSec": 8.140334747567916,
+      "samples": 15,
+      "itersPerSample": 1
+    },
+    {
+      "impl": "Rust/WASM text-only",
+      "size": "1mb",
+      "bytes": 1048362,
+      "medianMs": 93.54000000000087,
+      "mibPerSec": 10.688431833400468,
+      "samples": 15,
+      "itersPerSample": 1
+    },
+    {
+      "impl": "Rust/WASM (speed build)",
+      "size": "1mb",
+      "bytes": 1048362,
+      "medianMs": 53.32000000000153,
+      "mibPerSec": 18.750861097079152,
+      "samples": 15,
+      "itersPerSample": 1
+    },
+    {
+      "impl": "JavaScript (TS port)",
+      "size": "10mb",
+      "bytes": 10485623,
+      "medianMs": 850.1399999999994,
+      "mibPerSec": 11.762614800643021,
+      "samples": 7,
+      "itersPerSample": 1
+    },
+    {
+      "impl": "Rust/WASM (size build)",
+      "size": "10mb",
+      "bytes": 10485623,
+      "medianMs": 1159.8999999999978,
+      "mibPerSec": 8.621320240209219,
+      "samples": 7,
+      "itersPerSample": 1
+    },
+    {
+      "impl": "Rust/WASM text-only",
+      "size": "10mb",
+      "bytes": 10485623,
+      "medianMs": 1106.2599999999948,
+      "mibPerSec": 9.03934820622521,
+      "samples": 7,
+      "itersPerSample": 1
+    },
+    {
+      "impl": "Rust/WASM (speed build)",
+      "size": "10mb",
+      "bytes": 10485623,
+      "medianMs": 551.3799999999974,
+      "mibPerSec": 18.136075567881857,
+      "samples": 7,
+      "itersPerSample": 1
+    }
+  ],
+  "version": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:129.0) Gecko/20100101 Firefox/129.0"
+}

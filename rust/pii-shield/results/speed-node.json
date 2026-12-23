@@ -1,0 +1,153 @@
+{
+  "env": {
+    "runtime": "node v24.14.0",
+    "platform": "darwin arm64",
+    "date": "2026-12-21T13:54:35.808Z"
+  },
+  "results": [
+    {
+      "impl": "JavaScript (TS port)",
+      "size": "1kb",
+      "bytes": 1020,
+      "medianMs": 0.029434045454545435,
+      "mibPerSec": 33.04838963562026,
+      "samples": 15,
+      "itersPerSample": 374
+    },
+    {
+      "impl": "Rust/WASM (size build)",
+      "size": "1kb",
+      "bytes": 1020,
+      "medianMs": 0.02830868700265249,
+      "mibPerSec": 34.3621660249813,
+      "samples": 15,
+      "itersPerSample": 377
+    },
+    {
+      "impl": "Rust/WASM text-only",
+      "size": "1kb",
+      "bytes": 1020,
+      "medianMs": 0.025353042416452455,
+      "mibPerSec": 38.36808958687837,
+      "samples": 15,
+      "itersPerSample": 778
+    },
+    {
+      "impl": "Rust/WASM (speed build)",
+      "size": "1kb",
+      "bytes": 1020,
+      "medianMs": 0.01893539816513763,
+      "mibPerSec": 51.37192227229328,
+      "samples": 15,
+      "itersPerSample": 545
+    },
+    {
+      "impl": "JavaScript (TS port)",
+      "size": "100kb",
+      "bytes": 102387,
+      "medianMs": 4.283725000000004,
+      "mibPerSec": 22.794145803917534,
+      "samples": 15,
+      "itersPerSample": 5
+    },
+    {
+      "impl": "Rust/WASM (size build)",
+      "size": "100kb",
+      "bytes": 102387,
+      "medianMs": 4.340250000000014,
+      "mibPerSec": 22.497287537327665,
+      "samples": 15,
+      "itersPerSample": 5
+    },
+    {
+      "impl": "Rust/WASM text-only",
+      "size": "100kb",
+      "bytes": 102387,
+      "medianMs": 3.9894374999999704,
+      "mibPerSec": 24.47559392367657,
+      "samples": 15,
+      "itersPerSample": 6
+    },
+    {
+      "impl": "Rust/WASM (speed build)",
+      "size": "100kb",
+      "bytes": 102387,
+      "medianMs": 3.012630999999991,
+      "mibPerSec": 32.41148757809603,
+      "samples": 15,
+      "itersPerSample": 7
+    },
+    {
+      "impl": "JavaScript (TS port)",
+      "size": "1mb",
+      "bytes": 1048362,
+      "medianMs": 48.226750000000266,
+      "mibPerSec": 20.731148453841147,
+      "samples": 15,
+      "itersPerSample": 1
+    },
+    {
+      "impl": "Rust/WASM (size build)",
+      "size": "1mb",
+      "bytes": 1048362,
+      "medianMs": 52.00179200000002,
+      "mibPerSec": 19.226181930351334,
+      "samples": 15,
+      "itersPerSample": 1
+    },
+    {
+      "impl": "Rust/WASM text-only",
+      "size": "1mb",
+      "bytes": 1048362,
+      "medianMs": 49.98808300000019,
+      "mibPerSec": 20.00068523724515,
+      "samples": 15,
+      "itersPerSample": 1
+    },
+    {
+      "impl": "Rust/WASM (speed build)",
+      "size": "1mb",
+      "bytes": 1048362,
+      "medianMs": 35.586207999999715,
+      "mibPerSec": 28.095039339293947,
+      "samples": 15,
+      "itersPerSample": 1
+    },
+    {
+      "impl": "JavaScript (TS port)",
+      "size": "10mb",
+      "bytes": 10485623,
+      "medianMs": 528.0073339999999,
+      "mibPerSec": 18.938883425847745,
+      "samples": 7,
+      "itersPerSample": 1
+    },
+    {
+      "impl": "Rust/WASM (size build)",
+      "size": "10mb",
+      "bytes": 10485623,
+      "medianMs": 516.7110420000008,
+      "mibPerSec": 19.352923653252674,
+      "samples": 7,
+      "itersPerSample": 1
+    },
+    {
+      "impl": "Rust/WASM text-only",
+      "size": "10mb",
+      "bytes": 10485623,
+      "medianMs": 495.9549589999988,
+      "mibPerSec": 20.16285786673357,
+      "samples": 7,
+      "itersPerSample": 1
+    },
+    {
+      "impl": "Rust/WASM (speed build)",
+      "size": "10mb",
+      "bytes": 10485623,
+      "medianMs": 363.9556249999987,
+      "mibPerSec": 27.475518056957323,
+      "samples": 7,
+      "itersPerSample": 1
+    }
+  ]
+}

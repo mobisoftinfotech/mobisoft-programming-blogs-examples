@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PII Shield Assistant</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <h1>PII Shield Assistant</h1>
+      <p id="status" role="status">Loading…</p>
+    </div>
+    <div class="controls">
+      <select id="mode" aria-label="Model">
+        <option value="mock">Mock model (offline)</option>
+        <option value="openai">OpenAI</option>
+      </select>
+      <label class="toggle"><input id="redact" type="checkbox" checked /> Redaction</label>
+      <button id="reset" type="button">New conversation</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="chat" aria-label="Chat">
+      <div id="chat" class="scroll" aria-live="polite"></div>
+      <div class="composer">
+        <form id="ask">
+          <input id="prompt" placeholder="Message the assistant" aria-label="Your message" autocomplete="off" />
+          <button id="send" type="submit" disabled>Send</button>
+        </form>
+        <p>Cards, emails, phones and ID numbers are hidden from the LLM. Names and postal addresses are not.</p>
+      </div>
+    </section>
+
+    <aside aria-label="What the LLM sees">
+      <div class="aside-head">
+        <h2>What the LLM sees</h2>
+        <p>Every message to and from the model</p>
+      </div>
+      <div id="llm" class="scroll"></div>
+      <details class="debug">
+        <summary>Guardrail log and timings</summary>
+        <div id="log"></div>
+        <button id="large" type="button">Load large inbox (speed test)</button>
+      </details>
+    </aside>
+  </main>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

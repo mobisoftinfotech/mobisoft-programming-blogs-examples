@@ -1,0 +1,19 @@
+[package]
+name = "pii-bench"
+description = "Synthetic test-data generator, accuracy scorer and criterion benchmarks for pii-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]
+pii-core = { path = "../pii-core" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[dev-dependencies]
+criterion = { version = "0.5", default-features = false, features = ["cargo_bench_support"] }
+
+[[bench]]
+name = "redact"
+harness = false

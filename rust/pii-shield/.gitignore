@@ -1,0 +1,11 @@
+target/
+node_modules/
+dist/
+pkg-*/
+testdata/generated/
+.DS_Store
+
+# The repository's root .gitignore skips these, but this project needs them.
+!Cargo.lock
+!crates/pii-bench/src/bin/
+!pkg/pii_shield.js

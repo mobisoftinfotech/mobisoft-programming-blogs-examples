@@ -1,0 +1,36 @@
+{
+  "env": {
+    "platform": "macos aarch64",
+    "runtime": "rust native (release, lto)"
+  },
+  "results": [
+    {
+      "bytes": 1020,
+      "impl": "Rust native",
+      "medianMs": 0.0089396,
+      "mibPerSec": 108.81334765922134,
+      "size": "1kb"
+    },
+    {
+      "bytes": 102387,
+      "impl": "Rust native",
+      "medianMs": 1.74795,
+      "mibPerSec": 55.86192524608068,
+      "size": "100kb"
+    },
+    {
+      "bytes": 1048362,
+      "impl": "Rust native",
+      "medianMs": 21.067625,
+      "mibPerSec": 47.4565079688047,
+      "size": "1mb"
+    },
+    {
+      "bytes": 10485623,
+      "impl": "Rust native",
+      "medianMs": 207.472458,
+      "mibPerSec": 48.19853894350956,
+      "size": "10mb"
+    }
+  ]
+}

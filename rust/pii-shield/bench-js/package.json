@@ -1,0 +1,21 @@
+{
+  "name": "pii-bench-js",
+  "private": true,
+  "type": "module",
+  "description": "TypeScript port of pii-core plus the Rust/WASM vs JS benchmark harness",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "parity": "node src/parity.ts",
+    "accuracy": "node src/accuracy.ts",
+    "bench:node": "node src/bench-node.ts",
+    "build:browser": "esbuild browser/main.ts --bundle --format=esm --target=es2022 --outfile=browser/dist/main.js",
+    "bench:browser": "npm run build:browser && node src/run-browsers.ts",
+    "bench:manual": "npm run build:browser && node src/run-manual.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "esbuild": "^0.25.12",
+    "puppeteer-core": "^24.43.1",
+    "typescript": "5.9"
+  }
+}

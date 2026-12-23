@@ -1,0 +1,22 @@
+{
+  "name": "pii-shield-web-agent",
+  "private": true,
+  "type": "module",
+  "description": "Browser agent where every LLM call and tool result passes through the pii-shield Rust/WASM guardrail",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@openai/agents-core": "^0.24.0",
+    "@openai/agents-openai": "^0.24.0",
+    "openai": "^7.80.0",
+    "pii-shield": "file:../pkg",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "vite": "^7.1.0"
+  }
+}

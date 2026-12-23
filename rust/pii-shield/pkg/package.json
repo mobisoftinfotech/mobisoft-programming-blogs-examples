@@ -1,0 +1,17 @@
+{
+  "name": "pii-shield",
+  "type": "module",
+  "description": "WebAssembly bindings for pii-core (published to npm as pii-shield)",
+  "version": "0.1.0",
+  "license": "MIT OR Apache-2.0",
+  "files": [
+    "pii_shield_bg.wasm",
+    "pii_shield.js",
+    "pii_shield.d.ts"
+  ],
+  "main": "pii_shield.js",
+  "types": "pii_shield.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}

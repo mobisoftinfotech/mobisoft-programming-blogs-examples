@@ -1,0 +1,30 @@
+[workspace]
+resolver = "2"
+members = ["crates/pii-core", "crates/pii-wasm", "crates/pii-bench"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+
+# Native builds favour speed. The WASM build overrides opt-level to "z"
+# (see scripts/build-wasm.sh) to favour size.
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+
+[profile.bench]
+lto = true
+codegen-units = 1
+
+# Size-optimised profile for the shipped WASM package.
+[profile.wasm-size]
+inherits = "release"
+opt-level = "z"
+
+# Speed-optimised WASM, built only to measure the size/speed trade-off.
+[profile.wasm-speed]
+inherits = "release"
+opt-level = 3
